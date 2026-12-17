@@ -1,0 +1,293 @@
+<resources>
+    <string name="app_name">NX Player</string>
+    <string name="app_subtitle">Offline Media &amp; Music</string>
+    <string name="add_folder">Add Folder</string>
+    <string name="search_hint">Search by name…</string>
+    <string name="clear_search">Clear search</string>
+    <string name="tab_folders">Folders</string>
+    <string name="tab_all_media">All Files</string>
+    <string name="tab_music">Music</string>
+    <string name="tab_downloader">Downloader</string>
+    <string name="filter_all">All</string>
+    <string name="filter_video">Video</string>
+    <string name="filter_audio">Audio</string>
+    <string name="sort_label">Sort</string>
+    <string name="sort_name">Name</string>
+    <string name="sort_date">Date</string>
+    <string name="sort_size">Size</string>
+    <string name="sort_asc">Ascending</string>
+    <string name="sort_desc">Descending</string>
+    <string name="saf_folder_badge">Added Folder</string>
+    <string name="remove_folder">Remove Folder</string>
+    <string name="refresh_library">Refresh</string>
+    <string name="permission_title">Media Permission Needed</string>
+    <string name="permission_desc">Allow media access to view all videos and audio grouped by folders, or tap Add Folder below to pick a folder manually.</string>
+    <string name="permission_grant">Grant Permission</string>
+    <string name="permission_settings">Open Settings</string>
+    <string name="empty_library_title">No videos or audio found</string>
+    <string name="empty_library_desc">If MediaStore didn’t list your folder, tap “Add Folder” to pick VidMate or another download folder.</string>
+    <string name="empty_search_title">No matching results</string>
+    <string name="empty_search_desc">Try searching with a different keyword.</string>
+    <string name="back_to_folders">Back to folders</string>
+    <string name="play_pause">Play or Pause</string>
+    <string name="previous_media">Previous</string>
+    <string name="next_media">Next</string>
+    <string name="lock_screen">Lock Screen</string>
+    <string name="unlock_screen">Unlock Screen</string>
+    <string name="rotate_screen">Rotate Screen</string>
+    <string name="audio_tracks">Audio</string>
+    <string name="subtitles">Subtitles</string>
+    <string name="playback_speed">Speed</string>
+    <string name="load_srt_file">Load .srt from device</string>
+    <string name="subtitle_off">Subtitles Off</string>
+    <string name="audio_off">Audio Off</string>
+    <string name="resumed_from_last">Resumed from last position</string>
+    <string name="start_from_beginning">Start over</string>
+    <string name="error_corrupt_title">Cannot play this file</string>
+    <string name="error_corrupt_desc">The video or audio file is corrupted, incomplete, or in an unsupported format.</string>
+    <string name="error_permission_desc">Permission missing or the file was moved.</string>
+    <string name="retry">Retry</string>
+    <string name="go_back">Go Back</string>
+    <string name="volume_label">Volume</string>
+    <string name="brightness_label">Brightness</string>
+    <string name="seek_forward_10s">+10 Seconds</string>
+    <string name="seek_backward_10s">-10 Seconds</string>
+    <string name="no_audio_tracks">No extra audio tracks found</string>
+    <string name="no_subtitles">No subtitles found</string>
+    <string name="srt_loaded">Subtitle loaded</string>
+    <string name="srt_load_failed">Could not read subtitle file</string>
+    <string name="audio_only_badge">Audio Track</string>
+    <string name="pip_mode">Picture-in-Picture</string>
+    <string name="background_audio">Background Audio</string>
+    <string name="background_audio_on">Background play on</string>
+    <string name="background_audio_off">Background play off</string>
+    <string name="now_playing">Now Playing</string>
+    <string name="stop_playback">Stop</string>
+    <string name="notification_channel_playback">Media Playback</string>
+    <string name="notification_channel_desc">Background audio &amp; lock screen controls</string>
+    <string name="aspect_fit">Fit</string>
+    <string name="aspect_fill">Fill</string>
+    <string name="aspect_crop">Crop</string>
+    <string name="aspect_mode_label">Screen Mode</string>
+    <string name="decoder_label">Decoder</string>
+    <string name="decoder_auto">Auto</string>
+    <string name="decoder_hw">Hardware</string>
+    <string name="decoder_sw">Software</string>
+    <string name="subtitle_settings">Subtitle Settings</string>
+    <string name="subtitle_size">Font Size</string>
+    <string name="subtitle_color">Font Color</string>
+    <string name="subtitle_delay">Timing Sync</string>
+    <string name="subtitle_delay_reset">Reset</string>
+    <string name="equalizer_title">Equalizer &amp; Volume Boost</string>
+    <string name="equalizer_enable">Enable Equalizer</string>
+    <string name="equalizer_preset">Preset</string>
+    <string name="volume_boost">Volume Boost</string>
+    <string name="ab_repeat">A-B Repeat</string>
+    <string name="ab_set_a">Set Point A</string>
+    <string name="ab_set_b">Set Point B</string>
+    <string name="ab_clear">Clear A-B</string>
+    <string name="sleep_timer">Sleep Timer</string>
+    <string name="sleep_timer_off">Turn Off Timer</string>
+    <string name="playlists_tab">Playlists</string>
+    <string name="create_playlist">New Playlist</string>
+    <string name="playlist_name_hint">Enter playlist name…</string>
+    <string name="add_to_playlist">Add to Playlist</string>
+    <string name="delete_playlist">Delete Playlist</string>
+    <string name="empty_playlist_title">No playlists yet</string>
+    <string name="empty_playlist_desc">Tap “New Playlist” to organize your favorite videos or songs.</string>
+    <string name="private_folder">Private Folder</string>
+    <string name="set_pin_title">Set Private PIN</string>
+    <string name="enter_pin_title">Enter PIN</string>
+    <string name="pin_hint">Enter 4-digit PIN</string>
+    <string name="pin_mismatch">PINs do not match, try again</string>
+    <string name="pin_wrong">Wrong PIN</string>
+    <string name="lock_in_private">Move to Private Folder</string>
+    <string name="unlock_from_private">Remove from Private</string>
+    <string name="change_pin">Change PIN</string>
+    <string name="rename_file">Rename</string>
+    <string name="delete_file">Delete</string>
+    <string name="share_file">Share</string>
+    <string name="confirm_delete_title">Delete this file?</string>
+    <string name="confirm_delete_desc">This file will be permanently removed from your device.</string>
+    <string name="cancel">Cancel</string>
+    <string name="save">Save</string>
+    <string name="confirm">Confirm</string>
+    <string name="rename_success">File renamed</string>
+    <string name="rename_failed">Could not rename file</string>
+    <string name="delete_success">File deleted</string>
+    <string name="delete_failed">Could not delete file</string>
+    <string name="more_options">More options</string>
+
+    <!-- Music section, Shuffle & Repeat -->
+    <string name="music_songs">Songs</string>
+    <string name="music_albums">Albums</string>
+    <string name="music_artists">Artists</string>
+    <string name="music_playlists">Playlists</string>
+    <string name="unknown_artist">Unknown Artist</string>
+    <string name="unknown_album">Unknown Album</string>
+    <string name="shuffle_play">Shuffle Play</string>
+    <string name="shuffle_label">Shuffle</string>
+    <string name="shuffle_on">Shuffle On</string>
+    <string name="shuffle_off">Shuffle Off</string>
+    <string name="repeat_label">Repeat</string>
+    <string name="repeat_off">Repeat Off</string>
+    <string name="repeat_all">Repeat All</string>
+    <string name="repeat_one">Repeat One</string>
+    <string name="empty_music_title">No songs found</string>
+    <string name="empty_music_desc">Audio tracks on your device will appear here sorted by album and artist.</string>
+
+    <!-- Downloader & About -->
+    <string name="downloader_title">Downloader</string>
+    <string name="downloader_hint">Paste direct video or audio link (http/https)…</string>
+    <string name="downloader_paste">Paste</string>
+    <string name="downloader_start">Download</string>
+    <string name="downloader_step_note">Direct video/audio links download via Android DownloadManager. Internet is used only for this Downloader.</string>
+    <string name="downloader_empty_title">No downloads yet</string>
+    <string name="downloader_empty_desc">Paste a link or share from another app into NX Player.</string>
+    <string name="downloader_invalid_url">Enter a valid http:// or https:// media link</string>
+    <string name="downloader_play">Play in NX Player</string>
+    <string name="downloader_remove">Remove from list</string>
+    <string name="about_title">About</string>
+    <string name="about_close">Close</string>
+
+    <!-- Glance Widgets -->
+    <string name="widget_small_music_desc">Compact music controls (title, previous, play/pause, next)</string>
+    <string name="widget_large_music_desc">Large music widget with album artwork</string>
+    <string name="widget_resume_video_desc">Continue watching — resume your last video</string>
+    <string name="widget_resume_header">Continue Watching</string>
+    <string name="widget_no_music">No track selected</string>
+    <string name="widget_no_video">No unfinished video yet</string>
+    <string name="widget_tap_to_open">Tap to open NX Player</string>
+
+    <!-- MX Player style LibraryScreen controls -->
+    <string name="open_search">Search</string>
+    <string name="filter_menu_label">Filter</string>
+    <string name="play_last_video">Play last video</string>
+    <string name="no_last_video">No playable video found</string>
+
+    <!-- LinkLift Engine & Native MediaMuxer -->
+    <string name="downloader_analyze">Analyze</string>
+    <string name="downloader_analyzing">Checking link…</string>
+    <string name="downloader_extract_m4a">Extract M4A Audio</string>
+    <string name="downloader_extracting_m4a">Extracting audio…</string>
+    <string name="downloader_m4a_done">M4A audio created</string>
+    <string name="downloader_m4a_failed">No extractable audio track found in video</string>
+
+    <!-- Continue Watching -->
+    <string name="continue_watching">Continue Watching</string>
+    <string name="watched_percent">%1$s watched</string>
+
+    <!-- Favorites -->
+    <string name="favorites_title">Favorites</string>
+    <string name="add_to_favorites">Add to Favorites</string>
+    <string name="remove_from_favorites">Remove from Favorites</string>
+    <string name="favorite_added">Added to Favorites</string>
+    <string name="favorite_removed">Removed from Favorites</string>
+    <string name="empty_favorites_title">No favorite videos or songs</string>
+    <string name="empty_favorites_desc">Tap the heart icon in any menu or the player to add items to Favorites.</string>
+
+    <!-- Screenshot -->
+    <string name="take_screenshot">Screenshot</string>
+    <string name="screenshot_saved">Screenshot saved (Pictures/NX Player)</string>
+    <string name="screenshot_failed">Failed to capture screenshot</string>
+
+    <!-- Bookmarks -->
+    <string name="bookmarks_title">Bookmarks</string>
+    <string name="add_bookmark_here">Bookmark Here</string>
+    <string name="bookmark_note_hint">Add a note (optional)…</string>
+    <string name="bookmark_added">Bookmark saved</string>
+    <string name="bookmark_deleted">Bookmark deleted</string>
+    <string name="no_bookmarks_desc">No bookmarks for this video yet. Tap above to save a timestamp.</string>
+    <string name="delete_bookmark">Delete bookmark</string>
+
+    <!-- Mirror & Night Eye Comfort Filter -->
+    <string name="mirror_mode">Mirror</string>
+    <string name="mirror_on">Horizontal Mirror On</string>
+    <string name="mirror_off">Horizontal Mirror Off</string>
+    <string name="eye_comfort_title">Eye Comfort</string>
+    <string name="eye_comfort_enable">Enable Night Eye Filter</string>
+    <string name="eye_comfort_desc">Reduces blue light with a warm screen tint to ease eye strain at night.</string>
+    <string name="eye_comfort_intensity">Filter Intensity</string>
+
+    <!-- Kids Lock -->
+    <string name="kids_lock">Kids Lock</string>
+    <string name="kids_lock_active">Kids Lock enabled — enter PIN to unlock</string>
+    <string name="kids_lock_unlock">Unlock Kids Lock with PIN</string>
+    <string name="kids_pin_setup_title">Set Kids Lock PIN</string>
+    <string name="kids_pin_setup_desc">While Kids Lock is active, screen touches, buttons, and Back are disabled. A 4-digit PIN is required to unlock.</string>
+    <string name="kids_pin_verify_title">Enter PIN to unlock Kids Lock</string>
+    <string name="kids_pin_confirm_hint">Re-enter PIN</string>
+    <string name="kids_pin_length_error">Enter a 4-digit PIN</string>
+
+    <!-- Duplicate & Large Files -->
+    <string name="storage_analyzer_title">Duplicates &amp; Large Files</string>
+    <string name="duplicates_tab">Duplicates</string>
+    <string name="large_files_tab">Large Files</string>
+    <string name="analyzer_scanning">Scanning for duplicates &amp; large files…</string>
+    <string name="analyzer_safe_note">No file is ever deleted without your confirmation and system permission.</string>
+    <string name="no_duplicates_title">No duplicate files found</string>
+    <string name="no_duplicates_desc">No extra copies with matching size and content were found in your library.</string>
+    <string name="no_large_files_title">No files above this size</string>
+    <string name="no_large_files_desc">Select a smaller threshold above to check again.</string>
+    <string name="duplicate_group_count">%1$s duplicate files</string>
+    <string name="reclaimable_size">Reclaimable: %1$s</string>
+
+    <!-- Theme & Language -->
+    <string name="theme_and_language">Theme &amp; Language</string>
+    <string name="choose_theme_color">Theme Color</string>
+    <string name="choose_language">App Language</string>
+    <string name="lang_bengali">বাংলা</string>
+    <string name="lang_english">English</string>
+    <string name="theme_amber">Amber</string>
+    <string name="theme_cyan">Cyan</string>
+    <string name="theme_emerald">Emerald</string>
+    <string name="theme_crimson">Crimson</string>
+    <string name="theme_violet">Violet</string>
+
+    <!-- Onboarding & Release Readiness -->
+    <string name="onboarding_title">Welcome to NX Player</string>
+    <string name="onboarding_desc">Offline video, music, private folder, night eye filter, and gesture controls in one place.</string>
+    <string name="onboarding_perm_why_title">Why are permissions needed?</string>
+    <string name="onboarding_perm_why_body">• Media permission: To display videos and audio stored in your device folders.\n• Notification permission: To show background playback &amp; download progress.\nYour files and activity never leave your phone.</string>
+    <string name="onboarding_allow_start">Allow &amp; Continue</string>
+    <string name="onboarding_skip_saf">Later / Pick Folder</string>
+    <string name="settings_title">Settings</string>
+    <string name="send_feedback">Send Feedback (Email)</string>
+    <string name="feedback_subject">NX Player Feedback</string>
+    <string name="no_email_app">No email app found (hacksamsul2@gmail.com)</string>
+    <string name="privacy_policy">Privacy Policy</string>
+    <string name="privacy_policy_body">1. Offline-First Storage: Your videos, music, playlists, private PIN, and watch history stay strictly on your device.\n\n2. Zero Ads or Tracking: There are no ad SDKs, analytics, or user tracking in this app.\n\n3. Internet Scope: INTERNET permission is used only when you explicitly start a download or play an approved Live TV stream.\n\n4. Full Control: No file is deleted without your confirmation and system permission. You can pause suggestions or clear watch history anytime.</string>
+    <string name="confirm_delete_playlist_title">Delete this playlist?</string>
+    <string name="confirm_delete_playlist_desc">The playlist will be removed (your media files remain safe on device).</string>
+    <string name="confirm_delete_download_title">Remove from downloads?</string>
+    <string name="confirm_delete_download_desc">This download entry will be removed from the list.</string>
+
+    <!-- Live TV (assets/channels.json) -->
+    <string name="live_tv_title">Live TV</string>
+    <string name="live_tv_cat_all">All</string>
+    <string name="live_tv_cat_bd">Bangladesh</string>
+    <string name="live_tv_cat_news">News</string>
+    <string name="live_tv_cat_sports">Sports</string>
+    <string name="live_tv_cat_fav">Favorites</string>
+    <string name="live_tv_empty_title">No channels bundled yet</string>
+    <string name="live_tv_empty_desc">assets/channels.json is currently empty. Approved channels added to it will appear here by category.</string>
+    <string name="live_tv_stream_offline">This channel is currently offline or unavailable. Please try again later.</string>
+    <string name="live_tv_badge">LIVE</string>
+
+    <!-- For You (On-Device Suggestions) -->
+    <string name="for_you_title">For You</string>
+    <string name="for_you_subtitle">Computed locally on-device from your watch history &amp; favorites</string>
+    <string name="for_you_toggle">Show “For You” suggestions</string>
+    <string name="for_you_clear_history">Clear Watch History</string>
+    <string name="for_you_clear_confirm_title">Clear all watch history?</string>
+    <string name="for_you_clear_confirm_desc">Resume positions, Continue Watching, and suggestion history will be cleared. Your video files remain intact.</string>
+    <string name="for_you_history_cleared">Watch history cleared</string>
+    <string name="for_you_disabled_title">“For You” suggestions are turned off</string>
+    <string name="for_you_empty_desc">Watch videos or mark favorites to see local on-device suggestions here.</string>
+
+    <!-- Downloader Quality & Pause/Resume -->
+    <string name="downloader_quality_label">Choose Quality</string>
+    <string name="downloader_pause">Pause</string>
+    <string name="downloader_resume">Resume</string>
+    <string name="downloader_multi_note">Supports concurrent public media downloads, quality selection, and pause/resume. DRM or login-protected streams are never bypassed.</string>
+</resources>

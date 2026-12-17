@@ -1,0 +1,6 @@
+{
+  "name": "NX প্লেয়ার",
+  "description": "libVLC-চালিত বাংলা অফলাইন ভিডিও, মিউজিক ও ডাউনলোডার প্লেয়ার অ্যাপ",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

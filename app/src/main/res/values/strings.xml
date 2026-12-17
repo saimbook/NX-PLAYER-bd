@@ -1,0 +1,293 @@
+<resources>
+    <string name="app_name">NX প্লেয়ার</string>
+    <string name="app_subtitle">অফলাইন মিডিয়া ও মিউজিক</string>
+    <string name="add_folder">ফোল্ডার যোগ করুন</string>
+    <string name="search_hint">নাম দিয়ে খুঁজুন…</string>
+    <string name="clear_search">সার্চ মুছুন</string>
+    <string name="tab_folders">ফোল্ডার</string>
+    <string name="tab_all_media">সব ফাইল</string>
+    <string name="tab_music">মিউজিক</string>
+    <string name="tab_downloader">ডাউনলোডার</string>
+    <string name="filter_all">সব</string>
+    <string name="filter_video">ভিডিও</string>
+    <string name="filter_audio">অডিও</string>
+    <string name="sort_label">সাজান</string>
+    <string name="sort_name">নাম</string>
+    <string name="sort_date">তারিখ</string>
+    <string name="sort_size">সাইজ</string>
+    <string name="sort_asc">উর্ধ্বক্রম</string>
+    <string name="sort_desc">নিম্নক্রম</string>
+    <string name="saf_folder_badge">যুক্ত ফোল্ডার</string>
+    <string name="remove_folder">ফোল্ডার সরান</string>
+    <string name="refresh_library">রিলোড করুন</string>
+    <string name="permission_title">মিডিয়া অনুমতি প্রয়োজন</string>
+    <string name="permission_desc">আপনার ফোনের সব ভিডিও ও অডিও ফোল্ডার অনুযায়ী দেখানোর জন্য মিডিয়া পড়ার অনুমতি দিন। চাইলে অনুমতি ছাড়াই নিচে থেকে ফোল্ডার বেছে নিতে পারেন।</string>
+    <string name="permission_grant">অনুমতি দিন</string>
+    <string name="permission_settings">সেটিংস খুলুন</string>
+    <string name="empty_library_title">কোনো ভিডিও বা অডিও পাওয়া যায়নি</string>
+    <string name="empty_library_desc">MediaStore-এ ফাইল না থাকলে “ফোল্ডার যোগ করুন” বাটনে ট্যাপ করে VidMate বা অন্য ডাউনলোড ফোল্ডার বেছে নিন।</string>
+    <string name="empty_search_title">কোনো ফলাফল পাওয়া যায়নি</string>
+    <string name="empty_search_desc">অন্য নাম লিখে আবার খুঁজে দেখুন।</string>
+    <string name="back_to_folders">ফোল্ডারে ফিরুন</string>
+    <string name="play_pause">চালু বা বিরতি</string>
+    <string name="previous_media">আগেরটি</string>
+    <string name="next_media">পরেরটি</string>
+    <string name="lock_screen">স্ক্রিন লক</string>
+    <string name="unlock_screen">স্ক্রিন আনলক করুন</string>
+    <string name="rotate_screen">রোটেশন বদলান</string>
+    <string name="audio_tracks">অডিও</string>
+    <string name="subtitles">সাবটাইটেল</string>
+    <string name="playback_speed">স্পিড</string>
+    <string name="load_srt_file">ফোন থেকে .srt নিন</string>
+    <string name="subtitle_off">সাবটাইটেল বন্ধ</string>
+    <string name="audio_off">অডিও বন্ধ</string>
+    <string name="resumed_from_last">আগের জায়গা থেকে চালু হয়েছে</string>
+    <string name="start_from_beginning">শুরু থেকে</string>
+    <string name="error_corrupt_title">ফাইলটি চালানো যাচ্ছে না</string>
+    <string name="error_corrupt_desc">ভিডিও বা অডিও ফাইলটি নষ্ট, অসম্পূর্ণ অথবা সমর্থিত ফরম্যাটে নেই।</string>
+    <string name="error_permission_desc">ফাইলটি খোলার অনুমতি নেই অথবা ফাইলটি সরানো হয়েছে।</string>
+    <string name="retry">আবার চেষ্টা করুন</string>
+    <string name="go_back">ফিরে যান</string>
+    <string name="volume_label">ভলিউম</string>
+    <string name="brightness_label">ব্রাইটনেস</string>
+    <string name="seek_forward_10s">+১০ সেকেন্ড</string>
+    <string name="seek_backward_10s">-১০ সেকেন্ড</string>
+    <string name="no_audio_tracks">কোনো অতিরিক্ত অডিও ট্র্যাক পাওয়া যায়নি</string>
+    <string name="no_subtitles">কোনো সাবটাইটেল পাওয়া যায়নি</string>
+    <string name="srt_loaded">সাবটাইটেল যুক্ত হয়েছে</string>
+    <string name="srt_load_failed">সাবটাইটেল ফাইলটি পড়া যায়নি</string>
+    <string name="audio_only_badge">অডিও ট্র্যাক</string>
+    <string name="pip_mode">পিকচার-ইন-পিকচার</string>
+    <string name="background_audio">ব্যাকগ্রাউন্ড অডিও</string>
+    <string name="background_audio_on">ব্যাকগ্রাউন্ড প্লে চালু</string>
+    <string name="background_audio_off">ব্যাকগ্রাউন্ড প্লে বন্ধ</string>
+    <string name="now_playing">এখন চলছে</string>
+    <string name="stop_playback">বন্ধ করুন</string>
+    <string name="notification_channel_playback">মিডিয়া প্লেব্যাক</string>
+    <string name="notification_channel_desc">ব্যাকগ্রাউন্ড অডিও ও লক স্ক্রিন নিয়ন্ত্রণ</string>
+    <string name="aspect_fit">ফিট</string>
+    <string name="aspect_fill">ফিল</string>
+    <string name="aspect_crop">ক্রপ</string>
+    <string name="aspect_mode_label">স্ক্রিন মোড</string>
+    <string name="decoder_label">ডিকোডার</string>
+    <string name="decoder_auto">অটো</string>
+    <string name="decoder_hw">হার্ডওয়্যার</string>
+    <string name="decoder_sw">সফটওয়্যার</string>
+    <string name="subtitle_settings">সাবটাইটেল সেটিংস</string>
+    <string name="subtitle_size">অক্ষরের সাইজ</string>
+    <string name="subtitle_color">অক্ষরের রং</string>
+    <string name="subtitle_delay">সময় সমন্বয় (সিঙ্ক)</string>
+    <string name="subtitle_delay_reset">রিসেট</string>
+    <string name="equalizer_title">ইকুয়ালাইজার ও ভলিউম বুস্ট</string>
+    <string name="equalizer_enable">ইকুয়ালাইজার চালু করুন</string>
+    <string name="equalizer_preset">প্রিসেট</string>
+    <string name="volume_boost">ভলিউম বুস্ট</string>
+    <string name="ab_repeat">A-B রিপিট</string>
+    <string name="ab_set_a">A পয়েন্ট সেট</string>
+    <string name="ab_set_b">B পয়েন্ট সেট</string>
+    <string name="ab_clear">A-B বন্ধ</string>
+    <string name="sleep_timer">স্লিপ টাইমার</string>
+    <string name="sleep_timer_off">টাইমার বন্ধ</string>
+    <string name="playlists_tab">প্লেলিস্ট</string>
+    <string name="create_playlist">নতুন প্লেলিস্ট</string>
+    <string name="playlist_name_hint">প্লেলিস্টের নাম লিখুন…</string>
+    <string name="add_to_playlist">প্লেলিস্টে যোগ করুন</string>
+    <string name="delete_playlist">প্লেলিস্ট মুছুন</string>
+    <string name="empty_playlist_title">কোনো প্লেলিস্ট নেই</string>
+    <string name="empty_playlist_desc">“নতুন প্লেলিস্ট” বাটনে ট্যাপ করে আপনার পছন্দের ভিডিও বা অডিওর তালিকা তৈরি করুন।</string>
+    <string name="private_folder">প্রাইভেট ফোল্ডার</string>
+    <string name="set_pin_title">প্রাইভেট PIN সেট করুন</string>
+    <string name="enter_pin_title">PIN দিন</string>
+    <string name="pin_hint">৪ সংখ্যার PIN দিন</string>
+    <string name="pin_mismatch">PIN মেলেনি, আবার চেষ্টা করুন</string>
+    <string name="pin_wrong">ভুল PIN</string>
+    <string name="lock_in_private">প্রাইভেট ফোল্ডারে নিন</string>
+    <string name="unlock_from_private">প্রাইভেট থেকে সরান</string>
+    <string name="change_pin">PIN বদলান</string>
+    <string name="rename_file">নাম বদলান</string>
+    <string name="delete_file">মুছে ফেলুন</string>
+    <string name="share_file">শেয়ার করুন</string>
+    <string name="confirm_delete_title">ফাইল মুছে ফেলবেন?</string>
+    <string name="confirm_delete_desc">এই ফাইলটি ফোন থেকে স্থায়ীভাবে মুছে যাবে।</string>
+    <string name="cancel">বাতিল</string>
+    <string name="save">সেভ করুন</string>
+    <string name="confirm">নিশ্চিত করুন</string>
+    <string name="rename_success">নাম পরিবর্তন হয়েছে</string>
+    <string name="rename_failed">নাম পরিবর্তন করা যায়নি</string>
+    <string name="delete_success">ফাইল মুছে ফেলা হয়েছে</string>
+    <string name="delete_failed">ফাইল মোছা যায়নি</string>
+    <string name="more_options">আরও অপশন</string>
+
+    <!-- Music section, Shuffle & Repeat -->
+    <string name="music_songs">গান</string>
+    <string name="music_albums">অ্যালবাম</string>
+    <string name="music_artists">শিল্পী</string>
+    <string name="music_playlists">প্লেলিস্ট</string>
+    <string name="unknown_artist">অজানা শিল্পী</string>
+    <string name="unknown_album">অজানা অ্যালবাম</string>
+    <string name="shuffle_play">শাফল প্লে</string>
+    <string name="shuffle_label">শাফল</string>
+    <string name="shuffle_on">শাফল চালু</string>
+    <string name="shuffle_off">শাফল বন্ধ</string>
+    <string name="repeat_label">রিপিট</string>
+    <string name="repeat_off">রিপিট বন্ধ</string>
+    <string name="repeat_all">সব রিপিট</string>
+    <string name="repeat_one">একটি রিপিট</string>
+    <string name="empty_music_title">কোনো গান পাওয়া যায়নি</string>
+    <string name="empty_music_desc">ফোনের অডিও গান এখানে অ্যালবাম ও শিল্পী অনুযায়ী সাজানো থাকবে।</string>
+
+    <!-- Downloader & About -->
+    <string name="downloader_title">ডাউনলোডার</string>
+    <string name="downloader_hint">সরাসরি ভিডিও বা অডিও লিংক (http/https) পেস্ট করুন…</string>
+    <string name="downloader_paste">পেস্ট</string>
+    <string name="downloader_start">ডাউনলোড করুন</string>
+    <string name="downloader_step_note">সরাসরি ভিডিও/অডিও ফাইলের লিংক Android DownloadManager দিয়ে ডাউনলোড হয়। ইন্টারনেট শুধু এই ডাউনলোডারের জন্য ব্যবহৃত হয়।</string>
+    <string name="downloader_empty_title">কোনো ডাউনলোড নেই</string>
+    <string name="downloader_empty_desc">লিংক পেস্ট করুন অথবা অন্য অ্যাপ থেকে Share করে NX প্লেয়ার-এ পাঠান।</string>
+    <string name="downloader_invalid_url">সঠিক http:// বা https:// মিডিয়া লিংক দিন</string>
+    <string name="downloader_play">NX প্লেয়ার-এ চালান</string>
+    <string name="downloader_remove">তালিকা থেকে সরান</string>
+    <string name="about_title">অ্যাপ সম্পর্কে</string>
+    <string name="about_close">বন্ধ করুন</string>
+
+    <!-- Glance Widgets -->
+    <string name="widget_small_music_desc">ছোট মিউজিক কন্ট্রোল (নাম, আগের, প্লে/পজ, পরের)</string>
+    <string name="widget_large_music_desc">অ্যালবাম আর্টসহ বড় মিউজিক প্লেয়ার উইজেট</string>
+    <string name="widget_resume_video_desc">আবার দেখুন — সর্বশেষ ভিডিও যেখানে থেমেছিল</string>
+    <string name="widget_resume_header">আবার দেখুন</string>
+    <string name="widget_no_music">কোনো গান নির্বাচিত নেই</string>
+    <string name="widget_no_video">এখনো কোনো অসমাপ্ত ভিডিও নেই</string>
+    <string name="widget_tap_to_open">NX প্লেয়ার খুলতে ট্যাপ করুন</string>
+
+    <!-- MX Player style LibraryScreen controls -->
+    <string name="open_search">খুঁজুন</string>
+    <string name="filter_menu_label">ফিল্টার</string>
+    <string name="play_last_video">শেষ ভিডিও চালাও</string>
+    <string name="no_last_video">চালানোর মতো কোনো ভিডিও পাওয়া যায়নি</string>
+
+    <!-- LinkLift Engine & Native MediaMuxer -->
+    <string name="downloader_analyze">বিশ্লেষণ</string>
+    <string name="downloader_analyzing">লিংক পরীক্ষা হচ্ছে…</string>
+    <string name="downloader_extract_m4a">M4A অডিও নিন</string>
+    <string name="downloader_extracting_m4a">অডিও আলাদা হচ্ছে…</string>
+    <string name="downloader_m4a_done">M4A অডিও তৈরি হয়েছে</string>
+    <string name="downloader_m4a_failed">ভিডিওটিতে আলাদা করার মতো অডিও ট্র্যাক পাওয়া যায়নি</string>
+
+    <!-- Continue Watching -->
+    <string name="continue_watching">দেখা চালিয়ে যান</string>
+    <string name="watched_percent">%1$s দেখা হয়েছে</string>
+
+    <!-- Favorites -->
+    <string name="favorites_title">প্রিয়</string>
+    <string name="add_to_favorites">প্রিয়তে যোগ করুন</string>
+    <string name="remove_from_favorites">প্রিয় থেকে সরান</string>
+    <string name="favorite_added">প্রিয় তালিকায় যোগ হয়েছে</string>
+    <string name="favorite_removed">প্রিয় তালিকা থেকে সরানো হয়েছে</string>
+    <string name="empty_favorites_title">কোনো প্রিয় ভিডিও বা গান নেই</string>
+    <string name="empty_favorites_desc">যেকোনো ভিডিও বা গানের মেনু থেকে কিংবা প্লেয়ার থেকে হার্ট আইকনে ট্যাপ করে প্রিয় তালিকায় যোগ করুন।</string>
+
+    <!-- Screenshot -->
+    <string name="take_screenshot">স্ক্রিনশট</string>
+    <string name="screenshot_saved">স্ক্রিনশট সেভ হয়েছে (Pictures/NX Player)</string>
+    <string name="screenshot_failed">স্ক্রিনশট নেওয়া যায়নি</string>
+
+    <!-- Bookmarks -->
+    <string name="bookmarks_title">বুকমার্ক</string>
+    <string name="add_bookmark_here">এখানে বুকমার্ক করুন</string>
+    <string name="bookmark_note_hint">নোট লিখুন (ঐচ্ছিক)…</string>
+    <string name="bookmark_added">বুকমার্ক সেভ হয়েছে</string>
+    <string name="bookmark_deleted">বুকমার্ক মুছে ফেলা হয়েছে</string>
+    <string name="no_bookmarks_desc">এই ভিডিওতে এখনো কোনো বুকমার্ক নেই। পছন্দের দৃশ্য চিহ্নিত করতে উপরে ট্যাপ করুন।</string>
+    <string name="delete_bookmark">বুকমার্ক মুছুন</string>
+
+    <!-- Mirror & Night Eye Comfort Filter -->
+    <string name="mirror_mode">মিরর</string>
+    <string name="mirror_on">বাম-ডান মিরর চালু</string>
+    <string name="mirror_off">বাম-ডান মিরর বন্ধ</string>
+    <string name="eye_comfort_title">চোখের আরাম</string>
+    <string name="eye_comfort_enable">রাতের চোখ-আরাম ফিল্টার চালু</string>
+    <string name="eye_comfort_desc">নীল আলো কমিয়ে স্ক্রিনে উষ্ণ রাতের আভা দেয়, যাতে রাতে চোখে চাপ কম পড়ে।</string>
+    <string name="eye_comfort_intensity">ফিল্টারের মাত্রা</string>
+
+    <!-- Kids Lock -->
+    <string name="kids_lock">কিডস লক</string>
+    <string name="kids_lock_active">কিডস লক চালু — আনলক করতে PIN দিন</string>
+    <string name="kids_lock_unlock">PIN দিয়ে কিডস লক খুলুন</string>
+    <string name="kids_pin_setup_title">কিডস লক PIN সেট করুন</string>
+    <string name="kids_pin_setup_desc">কিডস লক চালু থাকলে স্ক্রিনের টাচ, ব্যাক বাটন ও কন্ট্রোল কাজ করবে না। খুলতে ৪ সংখ্যার PIN লাগবে।</string>
+    <string name="kids_pin_verify_title">কিডস লক খুলতে PIN দিন</string>
+    <string name="kids_pin_confirm_hint">PIN আবার লিখুন</string>
+    <string name="kids_pin_length_error">৪ সংখ্যার PIN দিন</string>
+
+    <!-- Duplicate & Large Files -->
+    <string name="storage_analyzer_title">ডুপ্লিকেট ও বড় ফাইল</string>
+    <string name="duplicates_tab">ডুপ্লিকেট</string>
+    <string name="large_files_tab">বড় ফাইল</string>
+    <string name="analyzer_scanning">একই ও বড় ফাইল খোঁজা হচ্ছে…</string>
+    <string name="analyzer_safe_note">আপনার অনুমতি ও সিস্টেম নিশ্চিতকরণ ছাড়া কোনো ফাইল মোছা হবে না।</string>
+    <string name="no_duplicates_title">কোনো ডুপ্লিকেট ফাইল নেই</string>
+    <string name="no_duplicates_desc">আপনার লাইব্রেরিতে একই আকার ও কনটেন্টের বাড়তি কপি পাওয়া যায়নি।</string>
+    <string name="no_large_files_title">এই সীমার বড় ফাইল নেই</string>
+    <string name="no_large_files_desc">উপর থেকে ছোট সাইজের সীমা বেছে আবার দেখুন।</string>
+    <string name="duplicate_group_count">%1$sটি একই ফাইল</string>
+    <string name="reclaimable_size">বাঁচানো যাবে: %1$s</string>
+
+    <!-- Theme & Language -->
+    <string name="theme_and_language">থিম ও ভাষা</string>
+    <string name="choose_theme_color">থিমের রং বাছাই করুন</string>
+    <string name="choose_language">ভাষা নির্বাচন করুন</string>
+    <string name="lang_bengali">বাংলা</string>
+    <string name="lang_english">English</string>
+    <string name="theme_amber">অ্যাম্বার</string>
+    <string name="theme_cyan">সায়ান</string>
+    <string name="theme_emerald">সবুজ</string>
+    <string name="theme_crimson">লাল</string>
+    <string name="theme_violet">বেগুনি</string>
+
+    <!-- Onboarding & Release Readiness -->
+    <string name="onboarding_title">NX প্লেয়ারে স্বাগতম</string>
+    <string name="onboarding_desc">অফলাইন ভিডিও, মিউজিক, প্রাইভেট ফোল্ডার, রাতের চোখ-আরাম ফিল্টার এবং সব স্মার্ট কন্ট্রোল এক জায়গায়।</string>
+    <string name="onboarding_perm_why_title">পারমিশন কেন প্রয়োজন?</string>
+    <string name="onboarding_perm_why_body">• ভিডিও ও অডিও পড়ার অনুমতি: আপনার ফোনের ফোল্ডার ও গান দেখানোর জন্য।\n• নোটিফিকেশন অনুমতি: ব্যাকগ্রাউন্ড প্লে ও ডাউনলোডের অগ্রগতি দেখানোর জন্য।\nআপনার কোনো ফাইল বা তথ্য কখনোই বাইরে পাঠানো হয় না।</string>
+    <string name="onboarding_allow_start">অনুমতি দিন ও শুরু করুন</string>
+    <string name="onboarding_skip_saf">পরে / ফোল্ডার বাছাই</string>
+    <string name="settings_title">সেটিংস</string>
+    <string name="send_feedback">মতামত পাঠান (ইমেইল)</string>
+    <string name="feedback_subject">NX প্লেয়ার মতামত / রিপোর্ট</string>
+    <string name="no_email_app">ইমেইল পাঠানোর কোনো অ্যাপ পাওয়া যায়নি (hacksamsul2@gmail.com)</string>
+    <string name="privacy_policy">Privacy Policy</string>
+    <string name="privacy_policy_body">১. অফলাইন-ফার্স্ট সুরক্ষা: আপনার ফোনের ভিডিও, গান, প্লেলিস্ট, প্রাইভেট ফোল্ডারের PIN এবং দেখার ইতিহাস সম্পূর্ণভাবে ফোনের ভেতরেই সংরক্ষিত থাকে।\n\n২. কোনো বিজ্ঞাপন বা ট্র্যাকিং নেই: অ্যাপটিতে কোনো বিজ্ঞাপন SDK, অ্যানালিটিক্স বা ব্যবহারকারীর ডেটা সংগ্রহের ব্যবস্থা নেই।\n\n৩. ইন্টারনেট ব্যবহারের সীমা: INTERNET অনুমতি শুধুমাত্র ডাউনলোডার বা লাইভ টিভি স্ট্রিম চালানোর সময় সরাসরি আপনার নির্বাচিত লিংকের জন্য ব্যবহৃত হয়।\n\n৪. অনুমতি ও নিয়ন্ত্রণ: কোনো ফাইল আপনার স্পষ্ট নিশ্চিতকরণ ও সিস্টেম অনুমতি ছাড়া মোছা হয় না। যেকোনো সময় ইতিহাস মুছে ফেলা বা সাজেশন বন্ধ করা যাবে।</string>
+    <string name="confirm_delete_playlist_title">প্লেলিস্ট মুছে ফেলবেন?</string>
+    <string name="confirm_delete_playlist_desc">প্লেলিস্টটি তালিকা থেকে মুছে যাবে (মূল ফাইল ফোনেই থাকবে)।</string>
+    <string name="confirm_delete_download_title">ডাউনলোড তালিকা থেকে সরাবেন?</string>
+    <string name="confirm_delete_download_desc">এই ডাউনলোড আইটেমটি তালিকা থেকে সরানো হবে।</string>
+
+    <!-- Live TV (assets/channels.json) -->
+    <string name="live_tv_title">লাইভ টিভি</string>
+    <string name="live_tv_cat_all">সব</string>
+    <string name="live_tv_cat_bd">বাংলাদেশ</string>
+    <string name="live_tv_cat_news">সংবাদ</string>
+    <string name="live_tv_cat_sports">খেলা</string>
+    <string name="live_tv_cat_fav">প্রিয় চ্যানেল</string>
+    <string name="live_tv_empty_title">কোনো চ্যানেল তালিকা যুক্ত নেই</string>
+    <string name="live_tv_empty_desc">বর্তমানে assets/channels.json তালিকা খালি আছে। অনুমোদিত চ্যানেলের তথ্য যোগ করলে এখানে বাংলাদেশ, সংবাদ ও খেলার চ্যানেল দেখা যাবে।</string>
+    <string name="live_tv_stream_offline">চ্যানেলটি এখন বন্ধ আছে বা স্ট্রিম চালু করা যাচ্ছে না। অনুগ্রহ করে পরে আবার চেষ্টা করুন।</string>
+    <string name="live_tv_badge">লাইভ</string>
+
+    <!-- For You (On-Device Suggestions) -->
+    <string name="for_you_title">আপনার জন্য</string>
+    <string name="for_you_subtitle">আপনার দেখার ইতিহাস ও প্রিয় তালিকা থেকে ফোনের ভেতরেই তৈরি</string>
+    <string name="for_you_toggle">“আপনার জন্য” সাজেশন দেখান</string>
+    <string name="for_you_clear_history">দেখার ইতিহাস মুছুন</string>
+    <string name="for_you_clear_confirm_title">সব দেখার ইতিহাস মুছবেন?</string>
+    <string name="for_you_clear_confirm_desc">আগের প্লে পজিশন, দেখা চালিয়ে যান সারি ও সাজেশনের ইতিহাস মুছে যাবে। মূল ভিডিও ফাইলগুলো ফোনেই থাকবে।</string>
+    <string name="for_you_history_cleared">দেখার ইতিহাস মুছে ফেলা হয়েছে</string>
+    <string name="for_you_disabled_title">“আপনার জন্য” সাজেশন বন্ধ আছে</string>
+    <string name="for_you_empty_desc">ভিডিও দেখলে বা প্রিয় তালিকায় যোগ করলে এখানে স্মার্ট সাজেশন দেখাবে।</string>
+
+    <!-- Downloader Quality & Pause/Resume -->
+    <string name="downloader_quality_label">কোয়ালিটি বাছাই করুন</string>
+    <string name="downloader_pause">বিরতি</string>
+    <string name="downloader_resume">চালু করুন</string>
+    <string name="downloader_multi_note">পাবলিক ভিডিও ও অডিও লিংক একসাথে একাধিক ডাউনলোড, কোয়ালিটি বাছাই এবং পজ/রিজিউম করা যায়। DRM বা লগইন-সুরক্ষিত লিংক বাইপাস করা হয় না।</string>
+</resources>
