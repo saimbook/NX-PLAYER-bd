@@ -64,9 +64,6 @@ interface MediaDao {
     @Query("DELETE FROM playback_history")
     suspend fun clearPlaybackHistory()
 
-    @Query("DELETE FROM playback_history")
-    suspend fun clearPlaybackHistory()
-
     @Query("DELETE FROM playlist_items WHERE mediaUri = :mediaUri")
     suspend fun deletePlaylistItemsByUri(mediaUri: String)
 

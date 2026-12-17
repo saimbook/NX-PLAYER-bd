@@ -559,18 +559,6 @@ class MainActivity : ComponentActivity() {
         }
     }
 
-    private fun sendFeedbackEmail() {
-        val intent = Intent(Intent.ACTION_SENDTO).apply {
-            data = Uri.parse("mailto:hacksamsul2@gmail.com")
-            putExtra(Intent.EXTRA_SUBJECT, getString(R.string.feedback_subject))
-        }
-        try {
-            startActivity(intent)
-        } catch (_: Throwable) {
-            Toast.makeText(this, R.string.no_email_app, Toast.LENGTH_LONG).show()
-        }
-    }
-
     private fun enterPipIfPossible() {
         if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
             runCatching {

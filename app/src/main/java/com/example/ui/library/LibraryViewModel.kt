@@ -4,9 +4,12 @@ import android.app.Application
 import android.net.Uri
 import androidx.lifecycle.AndroidViewModel
 import androidx.lifecycle.viewModelScope
+import com.chaquo.python.Python
+import com.chaquo.python.android.AndroidPlatform
 import com.example.data.downloader.DownloadEnqueueResult
 import com.example.data.downloader.LinkAnalysisResult
 import com.example.data.downloader.LinkLiftEngine
+import com.example.data.downloader.LinkPlatform
 import com.example.data.downloader.LinkPreview
 import com.example.data.downloader.LinkQualityVariant
 import com.example.data.downloader.MediaDownloader
@@ -27,7 +30,6 @@ import com.example.data.repository.LiveTvRepository
 import com.example.data.repository.MediaCleanupAnalyzer
 import com.example.data.repository.MediaRepository
 import com.example.data.repository.RecommendationEngine
-import com.example.data.repository.RecommendationEngine
 import com.example.model.DownloadStatus
 import com.example.model.DownloadTaskItem
 import com.example.model.LibraryTab
@@ -43,6 +45,7 @@ import com.example.model.SortDirection
 import com.example.model.SortOption
 import com.example.util.PermissionHelper
 import com.example.widget.WidgetStateStore
+import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.Job
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.flow.MutableStateFlow
@@ -52,6 +55,9 @@ import kotlinx.coroutines.flow.combine
 import kotlinx.coroutines.flow.stateIn
 import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.launch
+import kotlinx.coroutines.withContext
+import org.json.JSONObject
+import java.io.File
 
 data class LibraryUiState(
     val isLoading: Boolean = true,
@@ -797,7 +803,7 @@ class LibraryViewModel(application: Application) : AndroidViewModel(application)
                     selectedDownloadVariant = null,
                 )
             }
-            when (val res = LinkLiftEngine.analyzeLink(input)) {
+            when (val res = analyzeLinkWithChaquopy(input)) {
                 is LinkAnalysisResult.Ready -> {
                     controlsFlow.update {
                         it.copy(
@@ -866,7 +872,7 @@ class LibraryViewModel(application: Application) : AndroidViewModel(application)
             }
 
             controlsFlow.update { it.copy(isAnalyzingLink = true, downloadStatusMessage = null) }
-            when (val analysis = LinkLiftEngine.analyzeLink(input)) {
+            when (val analysis = analyzeLinkWithChaquopy(input)) {
                 is LinkAnalysisResult.Ready -> {
                     controlsFlow.update { it.copy(isAnalyzingLink = false) }
                     enqueuePreviewAndReset(analysis.preview, analysis.preview.variants.firstOrNull())
@@ -888,6 +894,84 @@ class LibraryViewModel(application: Application) : AndroidViewModel(application)
                     }
                 }
             }
+        }
+    }
+
+    private suspend fun analyzeLinkWithChaquopy(input: String): LinkAnalysisResult {
+        return when (val base = LinkLiftEngine.analyzeLink(input)) {
+            is LinkAnalysisResult.Ready,
+            is LinkAnalysisResult.Error -> base
+            is LinkAnalysisResult.RequiresExternalEngine -> {
+                extractViaChaquopyYtdlp(
+                    cleanedUrl = base.cleanedUrl,
+                    platform = base.platform,
+                    fallbackMessage = base.message,
+                )
+            }
+        }
+    }
+
+    private suspend fun extractViaChaquopyYtdlp(
+        cleanedUrl: String,
+        platform: LinkPlatform,
+        fallbackMessage: String,
+    ): LinkAnalysisResult = withContext(Dispatchers.IO) {
+        runCatching {
+            val app = getApplication<Application>()
+            if (!Python.isStarted()) {
+                Python.start(AndroidPlatform(app))
+            }
+            val jsRuntimePath = listOf(
+                File(app.filesDir, "qjs"),
+                File(app.applicationInfo.nativeLibraryDir, "libqjs.so"),
+            ).firstOrNull { it.exists() && it.canExecute() }?.absolutePath.orEmpty()
+
+            val pyModule = Python.getInstance().getModule("ytdlp_bridge")
+            val rawJson = pyModule.callAttr("extract_media", cleanedUrl, jsRuntimePath).toString()
+            val json = JSONObject(rawJson)
+            if (!json.optBoolean("ok", false)) {
+                val err = json.optString("error").ifBlank { fallbackMessage }
+                return@withContext LinkAnalysisResult.Error(err)
+            }
+
+            val arr = json.optJSONArray("variants")
+                ?: return@withContext LinkAnalysisResult.Error(fallbackMessage)
+            val variants = ArrayList<LinkQualityVariant>(arr.length())
+            for (i in 0 until arr.length()) {
+                val obj = arr.optJSONObject(i) ?: continue
+                val url = obj.optString("url").trim()
+                if (url.isBlank()) continue
+                val isAudio = obj.optBoolean("isAudio", false)
+                val mime = obj.optString("mimeType").ifBlank {
+                    if (isAudio) "audio/mp4" else "video/mp4"
+                }
+                variants += LinkQualityVariant(
+                    id = obj.optString("id").ifBlank { "yt_$i" },
+                    label = obj.optString("label").ifBlank { if (isAudio) "অডিও" else "ভিডিও" },
+                    url = url,
+                    mimeType = mime,
+                    mediaType = if (isAudio) MediaType.AUDIO else MediaType.VIDEO,
+                    contentLengthBytes = obj.optLong("sizeBytes", 0L).coerceAtLeast(0L),
+                )
+            }
+
+            val primary = variants.firstOrNull()
+                ?: return@withContext LinkAnalysisResult.Error(fallbackMessage)
+            val title = json.optString("title").ifBlank { "nx_video.mp4" }
+            LinkAnalysisResult.Ready(
+                LinkPreview(
+                    originalUrl = cleanedUrl,
+                    resolvedUrl = primary.url,
+                    title = title,
+                    mimeType = primary.mimeType,
+                    mediaType = primary.mediaType,
+                    contentLengthBytes = primary.contentLengthBytes,
+                    platform = platform,
+                    variants = variants,
+                ),
+            )
+        }.getOrElse { err ->
+            LinkAnalysisResult.Error(err.localizedMessage?.takeIf { it.isNotBlank() } ?: fallbackMessage)
         }
     }
 
@@ -947,20 +1031,6 @@ class LibraryViewModel(application: Application) : AndroidViewModel(application)
                     )
                 }
             }
-        }
-    }
-
-    fun pauseDownload(item: DownloadTaskItem) {
-        viewModelScope.launch {
-            downloader.pauseDownload(item)
-        }
-    }
-
-    fun resumeDownload(item: DownloadTaskItem) {
-        viewModelScope.launch {
-            downloader.resumeDownload(item)
-            controlsFlow.update { it.copy(downloadStatusMessage = null) }
-            ensureDownloadPollingIfActive()
         }
     }
 

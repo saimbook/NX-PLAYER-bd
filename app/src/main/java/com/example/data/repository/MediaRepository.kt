@@ -122,10 +122,6 @@ class MediaRepository(
         mediaDao.clearPlaybackHistory()
     }
 
-    suspend fun clearWatchHistory() = withContext(Dispatchers.IO) {
-        mediaDao.clearPlaybackHistory()
-    }
-
     fun resolveExternalItem(uri: Uri, mimeType: String?): MediaItem {
         return MediaScanner.resolveExternalUri(context, uri, mimeType)
     }

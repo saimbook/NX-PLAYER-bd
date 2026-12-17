@@ -6,6 +6,7 @@ plugins {
   alias(libs.plugins.google.devtools.ksp)
   alias(libs.plugins.secrets)
   alias(libs.plugins.google.services)
+  id("com.chaquo.python")
 }
 
 android {
@@ -19,21 +20,16 @@ android {
     versionCode = 1
     versionName = "1.0"
 
+    ndk {
+      abiFilters += listOf("arm64-v8a")
+    }
+
     testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
   }
 
-  val enableReleaseAbiSplits = gradle.startParameter.taskNames.any {
-    it.equals("assembleRelease", ignoreCase = true) ||
-      it.endsWith(":assembleRelease", ignoreCase = true) ||
-      it.equals("packageRelease", ignoreCase = true) ||
-      it.endsWith(":packageRelease", ignoreCase = true)
-  }
   splits {
     abi {
-      isEnable = enableReleaseAbiSplits
-      reset()
-      include("arm64-v8a")
-      isUniversalApk = false
+      isEnable = false
     }
   }
 
@@ -83,6 +79,17 @@ android {
   dependenciesInfo {
     includeInApk = false
     includeInBundle = true
+  }
+}
+
+chaquopy {
+  defaultConfig {
+    version = "3.11"
+    buildPython("python3")
+    pip {
+      install("yt-dlp")
+      install("yt-dlp-ejs")
+    }
   }
 }
 
